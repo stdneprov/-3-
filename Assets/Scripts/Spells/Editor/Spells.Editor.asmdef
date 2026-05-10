@@ -1,0 +1,12 @@
+{
+    "name": "Spells.Editor",
+    "references": [
+        "UnityEditor",
+        "UnityEngine.UIElementsModule",
+        "UnityEditor.UIElementsModule",
+        "Spells.Runtime",
+        "Effects.Runtime",
+        "Abstractions"
+    ],
+    "includePlatforms": [ "Editor" ]
+}

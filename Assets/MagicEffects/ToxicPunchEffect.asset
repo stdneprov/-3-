@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-3042371197436680939
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50d0924e0d6453d4bbc68c7c9572392f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.HealthEffectConfiguration
+  health: -100
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79b383e1770f7488df47299f5680f1, type: 3}
+  m_Name: ToxicPunchEffect
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectGraph
+  nodes:
+  - {fileID: 6250900512433092490}
+  edges: []
+--- !u!114 &6250900512433092490
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5aa73fd5bf04f24488a35ba6839db2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectNodeData
+  guid: 4b19c995-e15b-4c1b-a675-5466ce386dd3
+  position: {x: 300, y: 0.66666603}
+  title: Health
+  effectTypeName: Effects.Runtime.HealthEffect, Effects.Runtime, Version=0.0.0.0,
+    Culture=neutral, PublicKeyToken=null
+  configuration: {fileID: -3042371197436680939}

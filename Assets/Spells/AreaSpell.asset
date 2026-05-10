@@ -1,0 +1,22 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7bebcefca93d10e4cb95f0a1ecbe50f1, type: 3}
+  m_Name: AreaSpell
+  m_EditorClassIdentifier: Spells.Runtime::Spells.Runtime.Spell
+  type: 2
+  permanentEffects:
+  - effect: {fileID: 11400000, guid: 869a00322f019b443b65718543d7c968, type: 2}
+    duration: 0
+    period: 0
+  temporaryEffects: []
+  distance: 15
+  vfxPrefab: {fileID: 2318686743508280127, guid: 8293a58a13e4d7d458f6a1c4b3fab5a3, type: 3}

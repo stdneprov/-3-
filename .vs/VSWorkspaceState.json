@@ -1,0 +1,16 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\Assets",
+    "\\Assets\\Scripts",
+    "\\Assets\\Scripts\\Abstractions",
+    "\\Assets\\Scripts\\Effects",
+    "\\Assets\\Scripts\\Effects\\Editor",
+    "\\Assets\\Scripts\\Effects\\Runtime",
+    "\\Assets\\Scripts\\Spells",
+    "\\Assets\\Scripts\\Spells\\Editor",
+    "\\Assets\\Scripts\\Spells\\Runtime"
+  ],
+  "SelectedNode": "\\.gitignore",
+  "PreviewInSolutionExplorer": false
+}

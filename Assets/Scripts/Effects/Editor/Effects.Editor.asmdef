@@ -1,0 +1,12 @@
+{
+    "name": "Effects.Editor",
+    "references": [
+        "UnityEditor",
+        "UnityEngine.UIElementsModule",
+        "UnityEditor.UIElementsModule",
+        "Effects.Runtime",
+        "Characters",
+        "Abstractions"
+    ],
+    "includePlatforms": [ "Editor" ]
+}

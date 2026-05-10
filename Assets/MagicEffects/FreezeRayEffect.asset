@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8574517594694359195
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4854343ae00e6dc47aea79a83d3bd9da, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.SlowEffectConfiguration
+  speedPart: 0.1
+--- !u!114 &-4924346955205344342
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5aa73fd5bf04f24488a35ba6839db2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectNodeData
+  guid: 7e8e241e-da99-44f7-a3ae-8ef3dcd974ec
+  position: {x: 258.66666, y: -53.333336}
+  title: Slow
+  effectTypeName: Effects.Runtime.SlowEffect, Effects.Runtime, Version=0.0.0.0, Culture=neutral,
+    PublicKeyToken=null
+  configuration: {fileID: -8574517594694359195}
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79b383e1770f7488df47299f5680f1, type: 3}
+  m_Name: FreezeRayEffect
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectGraph
+  nodes:
+  - {fileID: -4924346955205344342}
+  edges: []

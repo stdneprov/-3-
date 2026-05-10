@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cf79b383e1770f7488df47299f5680f1, type: 3}
+  m_Name: PunchEffect
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectGraph
+  nodes:
+  - {fileID: 2658038981190906678}
+  edges: []
+--- !u!114 &2658038981190906678
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e5aa73fd5bf04f24488a35ba6839db2f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.EffectNodeData
+  guid: d7c9f97a-267e-4a22-8498-a453b8d255ef
+  position: {x: -31.333334, y: -198}
+  title: Health
+  effectTypeName: Effects.Runtime.HealthEffect, Effects.Runtime, Version=0.0.0.0,
+    Culture=neutral, PublicKeyToken=null
+  configuration: {fileID: 6644654132471921681}
+--- !u!114 &6644654132471921681
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 50d0924e0d6453d4bbc68c7c9572392f, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Effects.Runtime::Effects.Runtime.HealthEffectConfiguration
+  health: -30
